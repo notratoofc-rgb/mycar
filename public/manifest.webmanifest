@@ -1,0 +1,9 @@
+{
+  "name": "MyCar",
+  "short_name": "MyCar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f8fafc",
+  "icons": []
+}
